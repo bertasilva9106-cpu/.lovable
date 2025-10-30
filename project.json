@@ -1,0 +1,11 @@
+{
+  "type": "frontend",
+  "framework": "vite-react",
+  "language": "typescript",
+  "integrations": {
+    "github": true
+  },
+  "metadataVersion": 1,
+  "createdBy": "manual-recovery",
+  "createdAt": "2025-10-29T00:00:00Z"
+}
